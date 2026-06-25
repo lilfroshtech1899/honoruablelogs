@@ -1,0 +1,6 @@
+{
+  "name": "Honorable Logs Marketplace",
+  "description": "Advanced Digital Asset Clearinghouse for Premium Social Logs, Security Routing, and Targeted Scaling Boosters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
